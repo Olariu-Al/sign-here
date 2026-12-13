@@ -1,0 +1,26 @@
+{
+  "name": "sign-here",
+  "version": "1.0.0",
+  "description": "An AI agent signs EIP-712 typed data through 1Claw (key stays in the HSM); a local viem verifier checks the signer",
+  "directories": {
+    "doc": "docs",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "tsx --test test/*.test.ts",
+    "setup": "tsx --env-file=.env scripts/setup.ts",
+    "demo": "tsx --env-file=.env src/demo.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@1claw/sdk": "^0.63.21",
+    "viem": "^2.58.13"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "type": "module"
+}
